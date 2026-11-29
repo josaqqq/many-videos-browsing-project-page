@@ -118,26 +118,26 @@
 
       <article class="demo">
         <h3><span class="num">1</span>Motion overview</h3>
+        <p class="above">Selecting an object shows its trajectories from all videos. Dense areas are common motions; single lines are rare ones. Speed curves reveal timing differences between similar paths. Selecting a line plays its video.</p>
         <video autoplay muted loop playsinline preload="auto" poster="static/images/poster_overview_speed.jpg"><source src="static/videos/overview_speed.mp4" type="video/mp4"></video>
-        <p>Selecting the butterfly shows its trajectories from all videos. Dense areas are common motions; single lines are rare ones. Speed curves reveal timing differences between similar paths. Selecting a line plays its video.</p>
       </article>
 
       <article class="demo">
         <h3><span class="num">2</span>Stroke filtering</h3>
+        <p class="above">Drawing a stroke on the canvas keeps only similar trajectories, and the best match plays. Drawing a stroke on the speed curves (here: the butterfly moves, then slows down) filters by timing.</p>
         <video autoplay muted loop playsinline preload="auto" poster="static/images/poster_stroke_filtering.jpg"><source src="static/videos/stroke_filtering.mp4" type="video/mp4"></video>
-        <p>Drawing a stroke on the canvas keeps only similar trajectories, and the best match plays. Drawing a stroke on the speed curves (here: the butterfly stops, then speeds up) filters by timing.</p>
       </article>
 
       <article class="demo">
         <h3><span class="num">3</span>Region filtering</h3>
+        <p class="above">Drawing a rectangle filters the motions by region. A green rectangle keeps the motions that pass through it; a red rectangle removes them.</p>
         <video autoplay muted loop playsinline preload="auto" poster="static/images/poster_region.jpg"><source src="static/videos/region.mp4" type="video/mp4"></video>
-        <p>Drawing a rectangle filters the motions by region. A green rectangle keeps the motions that pass through it; a red rectangle removes them.</p>
       </article>
 
       <article class="demo">
         <h3><span class="num">4</span>Multi-scale focus</h3>
+        <p class="above">Users can shift the focus between the whole object and its parts (e.g., full body &harr; upper body &harr; arm of the dancer) to explore coarse object-level motion or fine part-level motion.</p>
         <video autoplay muted loop playsinline preload="auto" poster="static/images/poster_multiscale_focus.jpg"><source src="static/videos/multiscale_focus.mp4" type="video/mp4"></video>
-        <p>Users can shift the focus between the whole object and its parts (e.g., full body &harr; upper body &harr; arm of the dancer) to explore coarse object-level motion or fine part-level motion.</p>
       </article>
     </div>
   </section>
@@ -148,7 +148,7 @@
 
       <article class="demo">
         <h3>Video motion montage</h3>
-        <p class="above">Users pick object motions from different videos in MVB and compose them into a new video that was not in the generated collection (composed with a video denoising approach [Singer et al. 2025]).</p>
+        <p class="above">Users pick object motions from different videos in MVB and compose them into a new video that was not in the generated collection.</p>
 
         <div class="switcher">
           <button type="button" class="sw-nav sw-prev" aria-label="Previous example">
@@ -183,6 +183,7 @@
 
       <article class="demo">
         <h3>Interactive long video generation</h3>
+        <p class="above">The user explores the generated videos with MVB (left) and selects one (right). The selected video is extended, and the user explores and selects again. Repeating this stage by stage, the user designs a long video that reflects their intent.</p>
         <div class="switcher">
           <button type="button" class="sw-nav sw-prev" aria-label="Previous example">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -200,7 +201,6 @@
           </button>
           <div class="sw-foot"><span class="sw-label"></span><span class="sw-dots"></span></div>
         </div>
-        <p>The user explores the generated videos with MVB (left) and selects one (right). The selected video is extended with FramePack, and the user explores and selects again. Repeating this stage by stage, the user designs a long video that reflects their intent.</p>
       </article>
     </div>
   </section>
