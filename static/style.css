@@ -130,6 +130,49 @@ h2 {
 .strip .result video { box-shadow: 0 0 0 3px var(--accent); }
 .strip .result figcaption { color: var(--ink); font-weight: 700; }
 
+/* ---------- example switcher ---------- */
+.switcher {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  grid-template-areas: "prev slides next" ". foot .";
+  align-items: center;
+  column-gap: 14px;
+}
+.sw-slides { grid-area: slides; min-width: 0; }
+.sw-slide { display: none; }
+.sw-slide.is-active { display: block; }
+.sw-slide .strip { margin-bottom: 0; }
+.sw-slide > video { border-radius: var(--radius); border: 1px solid var(--line); background: #fff; }
+
+.sw-nav {
+  width: 44px; height: 44px; padding: 0;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: #fff; color: var(--ink);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+  transition: background .15s ease, transform .15s ease;
+}
+.sw-nav:hover { background: var(--ink); color: #fff; }
+.sw-nav:active { transform: scale(.94); }
+.sw-nav svg { width: 20px; height: 20px; }
+.sw-prev { grid-area: prev; }
+.sw-next { grid-area: next; }
+
+.sw-foot {
+  grid-area: foot;
+  display: flex; align-items: center; justify-content: center; gap: 14px;
+  margin-top: 12px;
+}
+.sw-label { font-size: .9rem; font-weight: 600; color: var(--ink); white-space: pre; }
+.sw-dots { display: flex; gap: 7px; }
+.sw-dot {
+  width: 9px; height: 9px; padding: 0; border: 0; border-radius: 50%;
+  background: #c9ced6; cursor: pointer;
+}
+.sw-dot.is-active { background: var(--ink); }
+
 /* ---------- bibtex ---------- */
 .bib-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
 .bib-head h2 { margin: 0; text-align: left; }
@@ -150,6 +193,8 @@ h2 {
 }
 
 @media (max-width: 760px) {
+  .switcher { grid-template-columns: 34px minmax(0, 1fr) 34px; column-gap: 6px; }
+  .sw-nav { width: 34px; height: 34px; }
   .masthead { padding-top: 48px; }
   .strip { grid-template-columns: repeat(2, 1fr); }
 }

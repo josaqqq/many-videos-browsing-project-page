@@ -150,30 +150,56 @@
         <h3>Video motion montage</h3>
         <p class="above">Users pick object motions from different videos in MVB and compose them into a new video that was not in the generated collection (composed with a video denoising approach [Singer et al. 2025]).</p>
 
-        <div class="strip">
+        <div class="switcher">
+          <button type="button" class="sw-nav sw-prev" aria-label="Previous example">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="sw-slides">
+            <div class="sw-slide" data-label="Astronaut &amp; robot"><div class="strip">
           <figure><img src="static/images/astronaut-robot_mvb.jpg" alt="MVB view, astronaut and robot" loading="lazy"><figcaption>Pick motions in MVB</figcaption></figure>
           <figure><video autoplay muted loop playsinline preload="auto" poster="static/images/poster_astronaut-robot_video-0102_traj.jpg"><source src="static/videos/astronaut-robot_video-0102_traj.mp4" type="video/mp4"></video><figcaption>Astronaut from video A</figcaption></figure>
           <figure><video autoplay muted loop playsinline preload="auto" poster="static/images/poster_astronaut-robot_video-0116_traj.jpg"><source src="static/videos/astronaut-robot_video-0116_traj.mp4" type="video/mp4"></video><figcaption>Robot from video B</figcaption></figure>
           <figure class="result"><video autoplay muted loop playsinline preload="auto" poster="static/images/poster_astronaut-robot_result_traj.jpg"><source src="static/videos/astronaut-robot_result_traj.mp4" type="video/mp4"></video><figcaption>Composed result</figcaption></figure>
-        </div>
-        <div class="strip">
+            </div></div>
+            <div class="sw-slide" data-label="Fruit splash"><div class="strip">
           <figure><img src="static/images/fruit-splash_mvb.jpg" alt="MVB view, fruit splash" loading="lazy"><figcaption>Pick motions in MVB</figcaption></figure>
           <figure><video autoplay muted loop playsinline preload="auto" poster="static/images/poster_fruit-splash_video1.jpg"><source src="static/videos/fruit-splash_video1.mp4" type="video/mp4"></video><figcaption>Video A</figcaption></figure>
           <figure><video autoplay muted loop playsinline preload="auto" poster="static/images/poster_fruit-splash_video2.jpg"><source src="static/videos/fruit-splash_video2.mp4" type="video/mp4"></video><figcaption>Video B</figcaption></figure>
           <figure class="result"><video autoplay muted loop playsinline preload="auto" poster="static/images/poster_fruit-splash_result.jpg"><source src="static/videos/fruit-splash_result.mp4" type="video/mp4"></video><figcaption>Composed result</figcaption></figure>
-        </div>
-        <div class="strip">
+            </div></div>
+            <div class="sw-slide" data-label="Dog &amp; boy"><div class="strip">
           <figure><img src="static/images/tree-stump_mvb.jpg" alt="MVB view, tree stump" loading="lazy"><figcaption>Pick motions in MVB</figcaption></figure>
           <figure><video autoplay muted loop playsinline preload="auto" poster="static/images/poster_tree-stump_video1.jpg"><source src="static/videos/tree-stump_video1.mp4" type="video/mp4"></video><figcaption>Video A</figcaption></figure>
           <figure><video autoplay muted loop playsinline preload="auto" poster="static/images/poster_tree-stump_video2.jpg"><source src="static/videos/tree-stump_video2.mp4" type="video/mp4"></video><figcaption>Video B</figcaption></figure>
           <figure class="result"><video autoplay muted loop playsinline preload="auto" poster="static/images/poster_tree-stump_result.jpg"><source src="static/videos/tree-stump_result.mp4" type="video/mp4"></video><figcaption>Composed result</figcaption></figure>
+            </div></div>
+          </div>
+          <button type="button" class="sw-nav sw-next" aria-label="Next example">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="sw-foot"><span class="sw-label"></span><span class="sw-dots"></span></div>
         </div>
       </article>
 
       <article class="demo">
         <h3>Interactive long video generation</h3>
-        <video autoplay muted loop playsinline preload="auto" poster="static/images/poster_longvideo_basketball.jpg"><source src="static/videos/longvideo_basketball_stages.mp4" type="video/mp4"></video>
-        <video autoplay muted loop playsinline preload="auto" poster="static/images/poster_longvideo_dancing-couple.jpg"><source src="static/videos/longvideo_dancing-couple_stages.mp4" type="video/mp4"></video>
+        <div class="switcher">
+          <button type="button" class="sw-nav sw-prev" aria-label="Previous example">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="sw-slides">
+            <div class="sw-slide" data-label="Basketball">
+            <video autoplay muted loop playsinline preload="auto" poster="static/images/poster_longvideo_basketball.jpg"><source src="static/videos/longvideo_basketball_stages.mp4" type="video/mp4"></video>
+            </div>
+            <div class="sw-slide" data-label="Dancing couple">
+            <video autoplay muted loop playsinline preload="auto" poster="static/images/poster_longvideo_dancing-couple.jpg"><source src="static/videos/longvideo_dancing-couple_stages.mp4" type="video/mp4"></video>
+            </div>
+          </div>
+          <button type="button" class="sw-nav sw-next" aria-label="Next example">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="sw-foot"><span class="sw-label"></span><span class="sw-dots"></span></div>
+        </div>
         <p>The user explores the generated videos with MVB (left) and selects one (right). The selected video is extended with FramePack, and the user explores and selects again. Repeating this stage by stage, the user designs a long video that reflects their intent.</p>
       </article>
     </div>
@@ -210,11 +236,44 @@
       setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
     });
   });
-  // Some browsers pause muted autoplay; resume videos when they come into view.
+  // Example switchers: show one example at a time, switched with the arrow buttons.
+  document.querySelectorAll('.switcher').forEach(function (sw) {
+    var slides = Array.prototype.slice.call(sw.querySelectorAll('.sw-slide'));
+    var label = sw.querySelector('.sw-label');
+    var dotsBox = sw.querySelector('.sw-dots');
+    var current = 0;
+    var dots = slides.map(function (_, i) {
+      var d = document.createElement('button');
+      d.type = 'button';
+      d.className = 'sw-dot';
+      d.setAttribute('aria-label', 'Example ' + (i + 1));
+      d.addEventListener('click', function () { show(i); });
+      dotsBox.appendChild(d);
+      return d;
+    });
+    function show(i) {
+      current = (i + slides.length) % slides.length;
+      slides.forEach(function (sl, k) {
+        var on = k === current;
+        sl.classList.toggle('is-active', on);
+        dots[k].classList.toggle('is-active', on);
+        sl.querySelectorAll('video').forEach(function (v) {
+          if (on) { v.currentTime = 0; v.play().catch(function () {}); } else { v.pause(); }
+        });
+      });
+      label.textContent = slides[current].dataset.label + '  (' + (current + 1) + ' / ' + slides.length + ')';
+    }
+    sw.querySelector('.sw-prev').addEventListener('click', function () { show(current - 1); });
+    sw.querySelector('.sw-next').addEventListener('click', function () { show(current + 1); });
+    show(0);
+  });
+
+  // Some browsers pause muted autoplay; resume visible videos when they come into view.
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        if (e.isIntersecting && e.target.paused) e.target.play().catch(function () {});
+        var v = e.target;
+        if (e.isIntersecting && v.paused && v.offsetParent !== null) v.play().catch(function () {});
       });
     }, { threshold: 0.25 });
     document.querySelectorAll('video[autoplay]').forEach(function (v) { io.observe(v); });
